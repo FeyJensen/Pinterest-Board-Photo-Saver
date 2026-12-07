@@ -4,7 +4,7 @@ A small macOS desktop app for saving photos from a public Pinterest board.
 
 ## Install
 
-Open `dist/Pinterest Photo Saver.dmg` and drag the app into Applications. The app includes Python and supports Apple Silicon and Intel Macs.
+Download `Pinterest.Photo.Saver.dmg` from the [latest release](https://github.com/FeyJensen/Pinterest-Board-Photo-Saver/releases/latest), open it, and drag the app into Applications. The app includes Python and supports Apple Silicon and Intel Macs.
 
 The current build is ad-hoc signed, not signed with an Apple Developer ID or notarized. macOS may block it on another Mac, especially after downloading it. To distribute it reliably, an Apple Developer account and a Developer ID Application certificate are needed to sign and notarize a release.
 
